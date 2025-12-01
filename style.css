@@ -1,0 +1,33 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,body{
+  height: 100%;
+  width: 100%;
+}
+
+:root{
+  --x : 250px;
+  --y : 250px;
+}
+
+body{
+  background-image: url("https://images.pexels.com/photos/36487/above-adventure-aerial-air.jpg");
+  background-color: rgba(0, 0, 0, 0.203);
+  background-position: center;
+  position: relative;
+}
+
+.spotlight{
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  background: radial-gradient(circle 150px at var(--x) var(--y),rgba(255,255,255,0.7),rgba(0,0,0,0.8)
+  );
+}
